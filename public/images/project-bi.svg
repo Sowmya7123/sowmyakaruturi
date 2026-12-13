@@ -1,0 +1,80 @@
+<svg width="1200" height="720" viewBox="0 0 1200 720" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="720" fill="#0A0A0F"/>
+  <defs>
+    <radialGradient id="g1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(260 120) rotate(35) scale(640 420)">
+      <stop stop-color="#8B5CF6" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#0A0A0F" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(960 580) rotate(180) scale(520 340)">
+      <stop stop-color="#3B82F6" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#0A0A0F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lineGrad" x1="120" y1="540" x2="730" y2="320" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="areaGrad" x1="0" y1="300" x2="0" y2="590" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8B5CF6" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="720" fill="url(#g1)"/>
+  <rect width="1200" height="720" fill="url(#g2)"/>
+
+  <!-- Window Frame -->
+  <rect x="64" y="56" width="1072" height="608" rx="22" fill="#111118" stroke="rgba(255,255,255,0.1)"/>
+  <rect x="64" y="56" width="1072" height="52" rx="22" fill="#15151F"/>
+  <circle cx="100" cy="82" r="6" fill="#EF4444" fill-opacity="0.7"/>
+  <circle cx="122" cy="82" r="6" fill="#F59E0B" fill-opacity="0.7"/>
+  <circle cx="144" cy="82" r="6" fill="#10B981" fill-opacity="0.7"/>
+  <rect x="460" y="72" width="280" height="20" rx="10" fill="rgba(255,255,255,0.06)"/>
+
+  <!-- KPI Row -->
+  <rect x="96" y="136" width="236" height="104" rx="16" fill="#161622" stroke="rgba(255,255,255,0.07)"/>
+  <rect x="116" y="158" width="88" height="10" rx="5" fill="rgba(255,255,255,0.22)"/>
+  <rect x="116" y="182" width="136" height="24" rx="6" fill="#F8FAFC"/>
+  <rect x="260" y="186" width="52" height="18" rx="9" fill="rgba(16,185,129,0.2)"/>
+
+  <rect x="352" y="136" width="236" height="104" rx="16" fill="#161622" stroke="rgba(255,255,255,0.07)"/>
+  <rect x="372" y="158" width="104" height="10" rx="5" fill="rgba(255,255,255,0.22)"/>
+  <rect x="372" y="182" width="120" height="24" rx="6" fill="#C4B5FD"/>
+  <rect x="516" y="186" width="52" height="18" rx="9" fill="rgba(139,92,246,0.25)"/>
+
+  <rect x="608" y="136" width="236" height="104" rx="16" fill="#161622" stroke="rgba(255,255,255,0.07)"/>
+  <rect x="628" y="158" width="96" height="10" rx="5" fill="rgba(255,255,255,0.22)"/>
+  <rect x="628" y="182" width="130" height="24" rx="6" fill="#93C5FD"/>
+  <rect x="772" y="186" width="52" height="18" rx="9" fill="rgba(59,130,246,0.25)"/>
+
+  <rect x="864" y="136" width="240" height="104" rx="16" fill="#161622" stroke="rgba(139,92,246,0.35)"/>
+  <rect x="884" y="158" width="84" height="10" rx="5" fill="rgba(255,255,255,0.22)"/>
+  <rect x="884" y="182" width="140" height="24" rx="6" fill="#38BDF8"/>
+  <rect x="1032" y="186" width="52" height="18" rx="9" fill="rgba(56,189,248,0.25)"/>
+
+  <!-- Main Trend Chart -->
+  <rect x="96" y="264" width="660" height="364" rx="18" fill="#14141F" stroke="rgba(255,255,255,0.07)"/>
+  <rect x="124" y="292" width="180" height="12" rx="6" fill="rgba(255,255,255,0.3)"/>
+  <rect x="124" y="314" width="110" height="8" rx="4" fill="rgba(255,255,255,0.14)"/>
+  <line x1="124" y1="380" x2="724" y2="380" stroke="rgba(255,255,255,0.05)"/>
+  <line x1="124" y1="445" x2="724" y2="445" stroke="rgba(255,255,255,0.05)"/>
+  <line x1="124" y1="510" x2="724" y2="510" stroke="rgba(255,255,255,0.05)"/>
+  <line x1="124" y1="575" x2="724" y2="575" stroke="rgba(255,255,255,0.05)"/>
+
+  <path d="M124 555 C195 520, 240 535, 310 470 C380 405, 435 445, 505 395 C575 345, 645 365, 724 318 L724 575 L124 575 Z" fill="url(#areaGrad)"/>
+  <path d="M124 555 C195 520, 240 535, 310 470 C380 405, 435 445, 505 395 C575 345, 645 365, 724 318" stroke="url(#lineGrad)" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="310" cy="470" r="6" fill="#8B5CF6" stroke="#0A0A0F" stroke-width="3"/>
+  <circle cx="505" cy="395" r="6" fill="#6366F1" stroke="#0A0A0F" stroke-width="3"/>
+  <circle cx="724" cy="318" r="7" fill="#38BDF8" stroke="#0A0A0F" stroke-width="3"/>
+
+  <!-- Right Side Breakdown -->
+  <rect x="780" y="264" width="324" height="364" rx="18" fill="#14141F" stroke="rgba(255,255,255,0.07)"/>
+  <rect x="808" y="292" width="150" height="12" rx="6" fill="rgba(255,255,255,0.3)"/>
+  <circle cx="942" cy="410" r="74" stroke="rgba(255,255,255,0.07)" stroke-width="20"/>
+  <circle cx="942" cy="410" r="74" stroke="#8B5CF6" stroke-width="20" stroke-dasharray="220 465" stroke-linecap="round"/>
+  <circle cx="942" cy="410" r="74" stroke="#3B82F6" stroke-width="20" stroke-dasharray="140 465" stroke-dashoffset="-235" stroke-linecap="round"/>
+  <rect x="816" y="528" width="252" height="14" rx="7" fill="rgba(255,255,255,0.08)"/>
+  <rect x="816" y="528" width="176" height="14" rx="7" fill="#8B5CF6"/>
+  <rect x="816" y="558" width="252" height="14" rx="7" fill="rgba(255,255,255,0.08)"/>
+  <rect x="816" y="558" width="132" height="14" rx="7" fill="#3B82F6"/>
+  <rect x="816" y="588" width="252" height="14" rx="7" fill="rgba(255,255,255,0.08)"/>
+  <rect x="816" y="588" width="96" height="14" rx="7" fill="#38BDF8"/>
+</svg>
